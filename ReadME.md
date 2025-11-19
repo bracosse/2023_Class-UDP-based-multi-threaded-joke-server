@@ -1,0 +1,1 @@
+This project is a small UDP-based multi-threaded joke server that spawns several "comedian" threads to produce jokes into a bounded buffer and serves clients over UDP with three request modes.

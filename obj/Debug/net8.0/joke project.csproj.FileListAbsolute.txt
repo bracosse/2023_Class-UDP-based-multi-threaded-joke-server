@@ -1,0 +1,28 @@
+C:\Users\habbo\OneDrive\Bureau\project\joke project\joke project\bin\Debug\net8.0\joke project.exe
+C:\Users\habbo\OneDrive\Bureau\project\joke project\joke project\bin\Debug\net8.0\joke project.deps.json
+C:\Users\habbo\OneDrive\Bureau\project\joke project\joke project\bin\Debug\net8.0\joke project.runtimeconfig.json
+C:\Users\habbo\OneDrive\Bureau\project\joke project\joke project\bin\Debug\net8.0\joke project.dll
+C:\Users\habbo\OneDrive\Bureau\project\joke project\joke project\bin\Debug\net8.0\joke project.pdb
+C:\Users\habbo\OneDrive\Bureau\project\joke project\joke project\obj\Debug\net8.0\joke project.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\habbo\OneDrive\Bureau\project\joke project\joke project\obj\Debug\net8.0\joke project.AssemblyInfoInputs.cache
+C:\Users\habbo\OneDrive\Bureau\project\joke project\joke project\obj\Debug\net8.0\joke project.AssemblyInfo.cs
+C:\Users\habbo\OneDrive\Bureau\project\joke project\joke project\obj\Debug\net8.0\joke project.csproj.CoreCompileInputs.cache
+C:\Users\habbo\OneDrive\Bureau\project\joke project\joke project\obj\Debug\net8.0\joke project.dll
+C:\Users\habbo\OneDrive\Bureau\project\joke project\joke project\obj\Debug\net8.0\refint\joke project.dll
+C:\Users\habbo\OneDrive\Bureau\project\joke project\joke project\obj\Debug\net8.0\joke project.pdb
+C:\Users\habbo\OneDrive\Bureau\project\joke project\joke project\obj\Debug\net8.0\joke project.genruntimeconfig.cache
+C:\Users\habbo\OneDrive\Bureau\project\joke project\joke project\obj\Debug\net8.0\ref\joke project.dll
+C:\Users\habbo\OneDrive\Bureau\progs\University of lodz\year1\Semester 2\conccurent programing\project\joke project\joke project\bin\Debug\net8.0\joke project.exe
+C:\Users\habbo\OneDrive\Bureau\progs\University of lodz\year1\Semester 2\conccurent programing\project\joke project\joke project\bin\Debug\net8.0\joke project.deps.json
+C:\Users\habbo\OneDrive\Bureau\progs\University of lodz\year1\Semester 2\conccurent programing\project\joke project\joke project\bin\Debug\net8.0\joke project.runtimeconfig.json
+C:\Users\habbo\OneDrive\Bureau\progs\University of lodz\year1\Semester 2\conccurent programing\project\joke project\joke project\bin\Debug\net8.0\joke project.dll
+C:\Users\habbo\OneDrive\Bureau\progs\University of lodz\year1\Semester 2\conccurent programing\project\joke project\joke project\bin\Debug\net8.0\joke project.pdb
+C:\Users\habbo\OneDrive\Bureau\progs\University of lodz\year1\Semester 2\conccurent programing\project\joke project\joke project\obj\Debug\net8.0\joke project.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\habbo\OneDrive\Bureau\progs\University of lodz\year1\Semester 2\conccurent programing\project\joke project\joke project\obj\Debug\net8.0\joke project.AssemblyInfoInputs.cache
+C:\Users\habbo\OneDrive\Bureau\progs\University of lodz\year1\Semester 2\conccurent programing\project\joke project\joke project\obj\Debug\net8.0\joke project.AssemblyInfo.cs
+C:\Users\habbo\OneDrive\Bureau\progs\University of lodz\year1\Semester 2\conccurent programing\project\joke project\joke project\obj\Debug\net8.0\joke project.csproj.CoreCompileInputs.cache
+C:\Users\habbo\OneDrive\Bureau\progs\University of lodz\year1\Semester 2\conccurent programing\project\joke project\joke project\obj\Debug\net8.0\joke project.dll
+C:\Users\habbo\OneDrive\Bureau\progs\University of lodz\year1\Semester 2\conccurent programing\project\joke project\joke project\obj\Debug\net8.0\refint\joke project.dll
+C:\Users\habbo\OneDrive\Bureau\progs\University of lodz\year1\Semester 2\conccurent programing\project\joke project\joke project\obj\Debug\net8.0\joke project.pdb
+C:\Users\habbo\OneDrive\Bureau\progs\University of lodz\year1\Semester 2\conccurent programing\project\joke project\joke project\obj\Debug\net8.0\joke project.genruntimeconfig.cache
+C:\Users\habbo\OneDrive\Bureau\progs\University of lodz\year1\Semester 2\conccurent programing\project\joke project\joke project\obj\Debug\net8.0\ref\joke project.dll
